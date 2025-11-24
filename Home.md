@@ -1,6 +1,6 @@
 Welcome to the Generative-Lives-Research-App wiki!
 
-The Generative-Lives-Research-Assistant is conceived as a Socratic research tool powered by Gemini. It is designed for a specific use case, which is to assist me (Colin Greenstreet) in analyzing the impact of GenAI on professional training and hierarchies. It is a very specific use case of a potentially more generalized tool, which, if implemented, would encourage users to engage in Socratic dialogue and forensic analysis with a LLM, in this case Gemini.
+**The Generative-Lives-Research-Assistant is conceived as a Socratic research tool powered by Gemini. It is designed for a specific use case, which is to assist me (Colin Greenstreet) in analyzing the impact of GenAI on professional training and hierarchies. It is a very specific use case of a potentially more generalized tool, which, if implemented, would encourage users to engage in Socratic dialogue and forensic analysis with a LLM, in this case Gemini.**
 
 I kicked off the development of the tool on Friday, November 21st 2025, just three days after the launch of Google's powerful Gemini 3 Pro Preview in the US and Europe. My intention was (and is) to test Gemini 3's broad conceptual, forensic, and coding capabilities. I am doing the development work in Google's AI Studio, using Code Assistant as my technical architect and coder. I have done some Red Hat testing using an instance of ChatGPT 5.1 in Thinking mode.
 
@@ -10,4 +10,4 @@ The initial brief to Gemini, which produced V1.0 of the model was:
 
 After four days we are now at V4.4, which appears stable, and is ready for some human beta testing.
 
-We have developed a User Manual and Beta Tester Protocol, which you can find in the GitHub repository associated with this wiki, or by clicking here.
+**We have developed a User Manual and Beta Tester Protocol, which you can find in the GitHub repository associated with this wiki, or by clicking [[text](url)](https://github.com/Addaci/Generative-Lives-Research-App/blob/main/GenerativeLives_RA_User_Manual_For_Beta_Testers_V1.3.pdf).**
