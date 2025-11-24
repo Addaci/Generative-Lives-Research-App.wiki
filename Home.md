@@ -6,8 +6,8 @@ I kicked off the development of the tool on Friday, November 21st 2025, just thr
 
 The initial brief to Gemini, which produced V1.0 of the model was:
 
-> "I want to build a research tool which will help me do the web research to support an article I am writing for my Substack Generative Lives [https://generativelives.substack.com/p/introducing-myself-colin-greenstreet]. The Theme of teh article is the public statements and evidence of professions about their specific uses of generative-ai and how they are training new entrants at associate level, and different tiers of experienced professionals between entry level and partner. The research tool should be capable of supporting in depth research and should be Socratic. I want the tool to help me the user think conceptually about the problem, and to think where I the user (helped by Gemini) might find evidence."
+> "I want to build a research tool which will help me do the web research to support an article I am writing for my Substack [Generative Lives](https://generativelives.substack.com/p/introducing-myself-colin-greenstreet). The theme of the article is the public statements and evidence of professions about their specific uses of generative-ai and how they are training new entrants at associate level, and different tiers of experienced professionals between entry level and partner. The research tool should be capable of supporting in depth research and should be Socratic. I want the tool to help me the user think conceptually about the problem, and to think where I the user (helped by Gemini) might find evidence."
 
-After four days we are now at V4.4, which appears stable, and is ready for some human beta testing.
+After **three days** we are now at V4.4, which appears stable, and is ready for some human beta testing.
 
-**We have developed a User Manual and Beta Tester Protocol, which you can find in the GitHub repository associated with this wiki, or by clicking [[text](url)](https://github.com/Addaci/Generative-Lives-Research-App/blob/main/GenerativeLives_RA_User_Manual_For_Beta_Testers_V1.3.pdf).**
+**We have developed a User Manual and Beta Tester Protocol, which you can find in the GitHub repository associated with this wiki, or by clicking [here](https://github.com/Addaci/Generative-Lives-Research-App/blob/main/GenerativeLives_RA_User_Manual_For_Beta_Testers_V1.3.pdf).**
