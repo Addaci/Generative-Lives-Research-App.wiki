@@ -10,4 +10,9 @@ The initial brief to Gemini, which produced V1.0 of the model was:
 
 After **three days** we are now at V4.4, which appears stable, and is ready for some human beta testing.
 
+I will be discussing the concept, design, and execution of the development of the Research Assistant at the first meeting of the new [ai-and-history collaboratory](https://github.com/Addaci/ai-and-history-collaboratory) on Tuesday, December 9th 2025.
+
+<img width="1370" height="769" alt="image" src="https://github.com/user-attachments/assets/a9f67b3c-fab4-468b-8fa8-e96097c562f6" />
+
+
 **We have developed a User Manual and Beta Tester Protocol, which you can find in the [GitHub repository associated with this wiki](https://github.com/Addaci/Generative-Lives-Research-App), or by clicking [here](https://github.com/Addaci/Generative-Lives-Research-App/blob/main/GenerativeLives_RA_User_Manual_For_Beta_Testers_V1.3.pdf).**
