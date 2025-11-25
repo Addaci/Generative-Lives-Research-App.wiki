@@ -10,4 +10,4 @@ The initial brief to Gemini, which produced V1.0 of the model was:
 
 After **three days** we are now at V4.4, which appears stable, and is ready for some human beta testing.
 
-**We have developed a User Manual and Beta Tester Protocol, which you can find in the GitHub repository associated with this wiki, or by clicking [here](https://github.com/Addaci/Generative-Lives-Research-App/blob/main/GenerativeLives_RA_User_Manual_For_Beta_Testers_V1.3.pdf).**
+**We have developed a User Manual and Beta Tester Protocol, which you can find in the [GitHub repository associated with this wiki](https://github.com/Addaci/Generative-Lives-Research-App), or by clicking [here](https://github.com/Addaci/Generative-Lives-Research-App/blob/main/GenerativeLives_RA_User_Manual_For_Beta_Testers_V1.3.pdf).**
